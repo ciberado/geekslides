@@ -180,7 +180,7 @@ export const SPEAKER_STYLES = `
     font-size: var(--gs-speaker-notes-font-size);
     line-height: 1.6;
     /* High-contrast text for readability under presentation lighting */
-    color: #f1f5f9;
+    color: #fff;
   }
 
   .notes-body::-webkit-scrollbar {
