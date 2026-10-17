@@ -10,7 +10,6 @@ export const SUPPORTS_ZOOM = typeof CSS !== 'undefined' && typeof CSS.supports =
 
 export const DEFAULT_NOTES_FONT_SIZE_REM = 1.15;
 export const MIN_NOTES_FONT_SIZE_REM = 0.9;
-export const MAX_NOTES_FONT_SIZE_REM = 1.75;
 export const MIN_NOTES_WIDTH_PX = 300;
 export const MIN_PREVIEW_HEIGHT_PX = 180;
 export const SPLITTER_SIZE_PX = 14;

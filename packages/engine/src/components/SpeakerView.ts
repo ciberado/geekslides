@@ -15,7 +15,6 @@ import {
   SUPPORTS_ZOOM,
   DEFAULT_NOTES_FONT_SIZE_REM,
   MIN_NOTES_FONT_SIZE_REM,
-  MAX_NOTES_FONT_SIZE_REM,
   MIN_NOTES_WIDTH_PX,
   MIN_PREVIEW_HEIGHT_PX,
   SPLITTER_SIZE_PX,
@@ -297,10 +296,9 @@ export class SpeakerView extends HTMLElement {
   }
 
   #adjustNotesFontSize(delta: number): void {
-    this.#notesFontSizeRem = this.#clamp(
-      this.#notesFontSizeRem + delta,
+    this.#notesFontSizeRem = Math.max(
       MIN_NOTES_FONT_SIZE_REM,
-      MAX_NOTES_FONT_SIZE_REM,
+      this.#notesFontSizeRem + delta,
     );
     this.#applyNotesFontSize();
   }
