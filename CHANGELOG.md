@@ -9,6 +9,15 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Agent skill `pptx-to-geekslides` (`.github/skills/pptx-to-geekslides/`) that converts
+  PowerPoint decks into GeekSlides decks. Each slide is a full-screen image rendered with
+  LibreOffice, its visible text comes from OCR or native text, and its notes go into
+  `::: Notes` blocks. It includes a `review` stage that lists the slides to check, a
+  `check` stage, and a helper config to serve a folder of decks with one sync room per deck.
+- "Agent Skills" section in the README and a skills list in AGENTS.md.
+
 <!-- Add new entries above this line -->
 
 ## [2.8.1] - 2026-08-31

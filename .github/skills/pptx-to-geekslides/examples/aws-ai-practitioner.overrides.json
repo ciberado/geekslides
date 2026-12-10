@@ -1,0 +1,126 @@
+{
+  "corrections": {
+    "AboutAWsBuilderLabs": "About AWS Builder Labs",
+    "anAWSSkillBuilderIndividualsubscriptionandTeamsubscription": "an AWS Skill Builder individual subscription and team subscription",
+    "AssociateOfficialPracticeExam": "Associate Official Practice Exam",
+    "AWSbuilderlabs": "AWS builder labs",
+    "AWSBuilderLabscontain": "AWS Builder Labs contain",
+    "AWSBuilderLabshelpyou": "AWS Builder Labs help you",
+    "AWSCertificationwithAWSCloud": "AWS Certification with AWS Cloud",
+    "AWSCertifiedSolutionsArchitect": "AWS Certified Solutions Architect",
+    "BackAWSCertifiedSolutionsArchitect": "Back AWS Certified Solutions Architect",
+    "AWSCertified": "AWS Certified",
+    "AWSfundamentals": "AWS Fundamentals",
+    "Awsonlinelearning": "AWS online learning",
+    "AWSSkillBuilderofferscourses": "AWS Skill Builder offers courses",
+    "Boundaryviolation": "Boundary violation",
+    "Certificationofficial": "Certification official",
+    "ContactUsSupportEnglishMyAccount": "Contact Us Support English My Account",
+    "Createoruseexisting": "Create or use existing",
+    "createsnewcontent": "creates new content",
+    "CustomerEnablement": "Customer Enablement",
+    "datasecurity": "data security",
+    "DesignSecureArchitectures": "Design Secure Architectures",
+    "EnrollandtakeanAwsCertification": "Enroll and take an AWS Certification",
+    "failuremodesandproducetrustworthyoutput": "failure modes and produce trustworthy output",
+    "Forgotpassword": "Forgot password",
+    "GenerativeAlEssentialsonAwS": "Generative AI Essentials on AWS",
+    "GenerativeAlEssentialsonAws": "Generative AI Essentials on AWS",
+    "GenerativeAlEssentials": "Generative AI Essentials",
+    "GenerativeAl": "Generative AI",
+    "Importantinformation": "Important information",
+    "Labswillbemadeavailablebyinstructors": "Labs will be made available by instructors",
+    "LearncloudskillsinaliveAwSenvironment": "Learn cloud skills in a live AWS environment",
+    "learncloudskills": "learn cloud skills",
+    "MachineLearning": "Machine Learning",
+    "MeetsRequirements": "Meets Requirements",
+    "OfficialPracticeQuestionSet": "Official Practice Question Set",
+    "orotherquestions": "or other questions",
+    "paceddigitalcourses": "paced digital courses",
+    "PartnerNetworkAwSMarketplace": "Partner Network AWS Marketplace",
+    "practiceexams": "practice exams",
+    "SolutionsArchitect": "Solutions Architect",
+    "stylequestions": "style questions",
+    "toprepareforyour": "to prepare for your",
+    "Useonlineoroffline": "Use online or offline",
+    "withPractice": "with practice",
+    "Writestatus": "Write status",
+    "Newhere?CreateaVitalSource": "New here? Create a VitalSource",
+    "AIBusiness": "AI Business",
+    "ExamPrep:": "Exam Prep:",
+    "andgroundaretrievedanswer": "and ground a retrieved answer",
+    "itwithAmazonBedrockAgentCoreHarness": "it with Amazon Bedrock AgentCore Harness",
+    "macOs": "macOS"
+  },
+  "icon_lines": [
+    "0",
+    "0OO",
+    "1",
+    "O",
+    "X"
+  ],
+  "titles": {
+    "M00_InstructorDeck": {
+      "2": "Module 0: Welcome and Course Overview"
+    },
+    "M08_InstructorDeck": {
+      "7": "Next Steps for Continued Learning",
+      "17": "Thank you"
+    }
+  },
+  "content": {
+    "M05_InstructorDeck": {
+      "18": [
+        "Scenario: Asked for a real price for 50 seats on annual billing, a retrieval-only tool finds the pricing page and quotes the per-seat rate and the annual tier, leaving the calculation to the user. An agent with a pricing tool returns the actual calculated quote for that exact configuration.",
+        "Question: Why does tool use make the agent more capable than retrieval alone?",
+        "A (correct): Tool use lets the agent reach into another system, a pricing API here, and act on the world rather than only quoting text about it. That is the leap from telling you about pricing to doing the pricing.",
+        "B: More documents still only produce more text to quote. The agent's advantage is acting through a tool, not retrieving a larger set.",
+        "C: Style is not the difference. A retrieval-only tool can write confidently and still leave the actual work undone.",
+        "D: Caching the page would only speed up retrieval. The agent's gain is computing a real result through a tool, not faster lookup."
+      ]
+    },
+    "M08_InstructorDeck": {
+      "10": [
+        "Foundational: Knowledge-based certification for foundational understanding of AWS Cloud. No prior experience necessary. Badges: AWS Certified Cloud Practitioner, AWS Certified AI Practitioner, AWS Certified AI Business Strategist (Business).",
+        "Professional: Role-based certifications that validate advanced skills and knowledge. At least two years of AWS Cloud experience is recommended. Badges: AWS Certified Generative AI Developer, AWS Certified Solutions Architect, AWS Certified DevOps Engineer.",
+        "Associate: Role-based certifications that showcase your knowledge and skills. Prior AWS Cloud or strong on-premises IT experience recommended. Badges: AWS Certified CloudOps Engineer, Solutions Architect, Data Engineer, Developer, Machine Learning Engineer.",
+        "Specialty: Certifications focused on specific topics. Recommended level of experience varies. Badges: AWS Certified Advanced Networking, AWS Certified Security."
+      ],
+      "12": [
+        "Subtitle: Get to know the exam and exam-style questions",
+        "Step 1: Review the exam guide.",
+        "Step 2: Sign up for access to AWS Skill Builder, the AWS online learning center.",
+        "Step 3: Enroll and take an AWS Certification Official Practice Question Set.",
+        "Sample exam-style question on screen (AWS Certified Solutions Architect - Associate Official Practice Question Set, SAA-C02): A solutions architect runs a containerized web application on Amazon Elastic Container Service (Amazon ECS) and needs the number of task copies to scale with load. Which routing solution distributes the load to the multiple tasks?",
+        "Correct answer (B): Configure an Application Load Balancer to distribute the requests by using dynamic host port mapping."
+      ],
+      "13": [
+        "Subtitle: Learn about exam topics in AWS Skill Builder",
+        "Step 1: Identify gaps in your exam topic knowledge.",
+        "Step 2: Enroll in self-paced digital courses you need to learn about.",
+        "Step 3: Access AWS Builder Labs to get hands-on. Apply your skills in AWS Management Console.",
+        "Screen: AWS Builder Labs page. Learn cloud skills in a live AWS environment. Button: Subscribe for self-paced labs.",
+        "About AWS Builder Labs: AWS Builder Labs help you learn cloud skills, hands-on with practice in the AWS Management Console. Learn at your own pace with 100+ Builder Labs, available with an AWS Skill Builder Individual subscription and Team subscription."
+      ],
+      "14": [
+        "Subtitle: Take exam prep training in AWS Skill Builder",
+        "Step 1: AWS Skill Builder offers courses across all domains.",
+        "Step 2: AWS Builder Labs contain hundreds of self-paced labs.",
+        "Step 3: Use gaming to prepare for your AWS Certification with AWS Cloud Quest.",
+        "Course card: Exam Prep: AWS Certified Solutions Architect - Associate. FREE. EN | 3h 00m. Rating 5.0. Digital training.",
+        "Course card: Exam Prep: AWS Certified Solutions Architect - Associate (with Practice Material...). ENROLLED. EN | 6h 00m. Rating 5.0. Digital training."
+      ],
+      "15": [
+        "Subtitle: Validate your exam readiness",
+        "Take an AWS Certification official practice exam with exam-style scoring.",
+        "Screen: AWS Certified Solutions Architect - Associate Official Practice Exam (SAA-C03), 100.0% complete. Predicted score: PASS. Overall scaled score: 1000. Questions taken: 65 of 65. Average answer time: 00:00:10. Time elapsed: 00:11:20. Attempt date: 12/30/2022.",
+        "Domain scores: 1.0 Design Secure Architectures, 20 of 20, Meets Requirements (1.1 Design secure access to AWS resources, 7 of 7; 1.2 Design secure workloads and applications, 6 of 6; 1.3 Determine appropriate data security controls, 7 of 7)."
+      ],
+      "17": [
+        "Corrections, feedback, or other questions?",
+        "Contact us at https://support.aws.amazon.com/#/contacts/aws-training.",
+        "All trademarks are the property of their owners."
+      ]
+    }
+  }
+}
