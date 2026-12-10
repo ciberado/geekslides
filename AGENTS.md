@@ -97,6 +97,7 @@ npm run docker:push     # Push all Docker images to Docker Hub
 - **Commands**: registered via `commands.register({ name, label, execute, category })`, two input modes: NORMAL (hotkeys) and TERMINAL (prompt)
 - **Docker**: single-container with Caddy reverse proxy; 3-stage build (app-builder, server-builder, runtime)
 - **How-to guides**: numbered `how-to/NN-slug.md` files — use the `how-to-guide` skill when creating or updating
+- **Agent skills**: one folder per skill under `.github/skills/<name>/` with a `SKILL.md` whose frontmatter has `name` and a `description` that starts with the situations it applies to ("Use when: ..."). Keep helper scripts in `scripts/` and sample inputs in `examples/` inside the same folder, and list the skill in the Documentation section of this file and in the README
 - **Version bumps**: when bumping any package version, update **all** `packages/*/package.json` files to the same version AND add a new entry to `CHANGELOG.md` following the Keep a Changelog format (`## [X.Y.Z] - YYYY-MM-DD`)
 
 ## Documentation
@@ -132,3 +133,7 @@ npm run docker:push     # Push all Docker images to Docker Hub
   - [vscode-autocomplete-nested-modifiers.md](vibe/features/vscode-autocomplete-nested-modifiers.md) — VSCode nested modifier autocomplete
   - [vscode-extension.md](vibe/features/vscode-extension.md) — VSCode extension
 - Use the `pre-commit-checklist` skill before committing to ensure tests pass and docs stay current
+- `.github/skills/` — Agent skills (procedures an AI agent follows, with scripts and examples):
+  - [pptx-to-geekslides](.github/skills/pptx-to-geekslides/SKILL.md) — Convert PowerPoint decks into GeekSlides decks: one full-screen screenshot per slide, notes in Details and Notes blocks, serving and sync rooms
+  - [how-to-guide](.github/skills/how-to-guide/SKILL.md) — Create or update how-to guides
+  - [pre-commit-checklist](.github/skills/pre-commit-checklist/SKILL.md) — Checks before committing

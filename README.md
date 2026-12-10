@@ -278,6 +278,16 @@ Step-by-step tutorials for every feature → **[how-to/README.md](how-to/README.
 | [15 — Use the Hub](how-to/15-use-the-hub.md) | Team sharing platform |
 | [18 — VS Code Extension](how-to/18-use-the-vscode-extension.md) | Authoring in VS Code |
 
+### Agent Skills
+
+Procedures that AI coding agents follow, with their scripts and examples → **[.github/skills/](.github/skills/)**
+
+| Skill | Use it to |
+|---|---|
+| [pptx-to-geekslides](.github/skills/pptx-to-geekslides/SKILL.md) | Convert PowerPoint decks into GeekSlides decks with full-screen slides and notes |
+| [how-to-guide](.github/skills/how-to-guide/SKILL.md) | Write or update a how-to guide |
+| [pre-commit-checklist](.github/skills/pre-commit-checklist/SKILL.md) | Run the checks before a commit |
+
 ### Technical Docs
 
 Architecture and design decisions → **[vibe/features/](vibe/features/)**
